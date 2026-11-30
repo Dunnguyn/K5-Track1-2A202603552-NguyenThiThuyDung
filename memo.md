@@ -77,53 +77,115 @@ Việc sử dụng nhiều công cụ khiến quy trình thiết kế bị phân
 - Intercom (2019): Đội ngũ 19 Designer tại ba thành phố gặp khó khăn do sử dụng nhiều công cụ riêng biệt và phát sinh chi phí phần mềm trùng lặp.
 - Help Scout (2019): Việc chuyển từ Sketch sang Figma đòi hỏi xem xét lại cấu trúc design system và đào tạo đội ngũ.
 - Botim (2026): Kết hợp design system, Dev Mode, Code Connect và Figma Make nhằm thu hẹp khoảng cách giữa thiết kế và mã nguồn.
-
 ### 2.5. Lực mạnh nhất
 
 **F1 – Push (Lực đẩy).**
 
-Sự phân mảnh trong quy trình thiết kế tạo ra chi phí phối hợp lặp lại qua nhiều chu kỳ phát triển sản phẩm, ảnh hưởng không chỉ đến Designer mà còn đến các vai trò liên quan.
+Vấn đề cốt lõi khiến Product Designer tìm kiếm giải pháp thay thế là sự phân mảnh của quy trình thiết kế, gây khó khăn trong quản lý phiên bản, cộng tác và bàn giao sản phẩm.
 
-Các trường hợp chuyển đổi sang Figma trước năm 2024 cho thấy nhu cầu giải quyết vấn đề này đã tồn tại ngay cả khi chưa có Generative AI.
+Bằng chứng từ các đội ngũ thực tế:
 
-Push giải thích vì sao người dùng cần thay đổi, trong khi Pull giải thích vì sao họ lựa chọn Figma thay vì công cụ khác. AI làm tăng sức hấp dẫn của Figma nhưng không phải nguồn gốc duy nhất của nhu cầu chuyển đổi.
+| Tổ chức | Nguyên nhân thúc đẩy chuyển đổi |
+|---|---|
+| [Intercom (2019)](https://www.intercom.com/blog/design-team-switching-to-figma/) | 19 Designer tại 3 thành phố gặp khó khăn trong phối hợp và phát sinh chi phí phần mềm trùng lặp. |
+| [Unsplash (2019)](https://unsplash.com/blog/what-the-figma/) | Hệ thống quản lý file và phiên bản liên tục gặp vấn đề dù đã được cải thiện. |
+| [Snapsheet (2022)](https://www.snapsheetclaims.com/post/why-we-made-the-switch-from-sketch-to-figma) | Mất thời gian quản lý phiên bản và đồng bộ prototype giữa Sketch, Abstract và InVision. |
+| [Semrush (2023)](https://careers.semrush.com/blog/how-to-switch-from-sketch-to-figma/) | Khi quy mô tăng từ 11 lên 44 sản phẩm, các vấn đề về thư viện component, đồng bộ và bàn giao trở nên nghiêm trọng hơn. |
+| [trivago (2023)](https://tech.trivago.com/post/2023-06-15-boosting-design-team-efficiency-trivagos-sketch-to-figma-journey) | Khó xác định phiên bản mới nhất, phải tổ chức nhiều cuộc họp đồng bộ và sử dụng nhiều công cụ. |
 
-Đây là nhận định định tính dựa trên các trường hợp thực tế được công bố, chưa được kiểm chứng bằng khảo sát đại diện.
+Push được đánh giá là lực mạnh nhất vì:
 
-**Nguồn tham khảo:**
+- Vấn đề xảy ra thường xuyên và ảnh hưởng đến nhiều vai trò trong nhóm phát triển sản phẩm.
+- Chi phí duy trì phương thức cũ tăng khi quy mô đội ngũ và số lượng sản phẩm tăng.
+- Động lực chuyển đổi đã tồn tại trước khi Figma tích hợp Generative AI.
 
-- [Intercom – How our design team switched to Figma](https://www.intercom.com/blog/design-team-switching-to-figma)
-- [Smashing Magazine – Moving From Sketch To Figma: A Case Study Of Migrating Design Systems](https://www.smashingmagazine.com/2019/09/migrating-design-systems-sketch-figma/)
-- [Figma – Introducing Figma Make](https://www.figma.com/blog/introducing-figma-make/)
-- [Figma – Botim's journey to AI-ready design](https://www.figma.com/customers/botim-ai-ready-design/)
+Push giải thích vì sao người dùng cần thay đổi, còn Pull giải thích vì sao họ lựa chọn Figma. AI làm tăng sức hấp dẫn của Figma nhưng không phải nguồn gốc duy nhất của nhu cầu chuyển đổi.
 
-## §3. Wrapper hay moat (40 điểm)
+## §3. Wrapper hay moat
 
-### Bóc từng lớp (10 điểm)
+### 3.1. Bóc từng lớp và phép thử “model ngày mai”
 
-<!-- Thêm các lớp phù hợp; ghi rõ có, không hoặc chưa xác định và dẫn chứng. -->
-| Lớp giá trị | Có/Không/Chưa xác định | Bằng chứng | Vai trò và giá trị |
+Giả định các mô hình AI nền tảng ngày mai có khả năng tạo giao diện, hiểu yêu cầu và sinh mã nguồn tốt hơn đáng kể.
+
+| ID | Lớp giá trị | Tồn tại | Bằng chứng | Nhãn | Lý do |
+|---|---|---|---|---|---|
+| L1 | Mô hình AI | Có | [Building Figma AI][S1] | Bù model yếu | Figma sử dụng cả model bên thứ ba và model được hậu huấn luyện riêng cho thiết kế. Lợi thế từ chất lượng model chuyên biệt có thể thu hẹp nếu model phổ thông ngày càng mạnh. |
+| L2 | AI tạo nội dung và giao diện | Có | [Figma AI][S2] | Bù model yếu | Khả năng tạo bản nháp, sinh nội dung và giao diện từ prompt có thể trở nên phổ biến khi các model nền tảng cải thiện. |
+| L3 | Xử lý ngữ cảnh và điều phối AI | Có | [Figma MCP Server][S3] | Bền | Agent cần hiểu cấu trúc file, component, variables và ngữ cảnh dự án. Model thông minh hơn không tự động có quyền truy cập những thông tin này. |
+| L4 | Design System và dữ liệu thiết kế | Có | [Figma Design Systems][S4] | Bền | Component, variables và thư viện dùng chung phản ánh quy tắc thiết kế riêng của từng tổ chức. Model mạnh hơn vẫn cần sử dụng các tài nguyên này để đảm bảo tính nhất quán. |
+| L5 | Cộng tác thời gian thực | Có | [Figma Design][S5] | Bền | Việc nhiều thành viên cùng thiết kế, phản hồi và thống nhất giải pháp là nhu cầu phối hợp giữa con người, không phải hạn chế của model AI. |
+| L6 | Workflow và tích hợp | Có | [Figma MCP Server][S3], [Form 10-K][S6] | Bền | Sự kết nối giữa thiết kế, prototype, bàn giao và phát triển phần mềm vẫn có giá trị ngay cả khi khả năng sinh code của AI được cải thiện. |
+| L7 | Cộng đồng và hệ sinh thái | Có | [Form 10-K][S6] | Bền | Community, plugins và tài nguyên do bên thứ ba đóng góp tạo ra giá trị tích lũy mà việc nâng cấp model không thể tự động thay thế. |
+| L8 | Chi phí chuyển đổi | Có | [Help Scout Case Study][S7], [Semrush Case Study][S8] | Bền | Việc chuyển đổi công cụ có thể đòi hỏi di chuyển tài nguyên, xây dựng lại design system, đào tạo nhân viên và điều chỉnh quy trình làm việc. |
+
+Các nhãn phản ánh nguồn giá trị chủ yếu của từng lớp, không có nghĩa toàn bộ thành phần trong một lớp đều bền hoặc dễ bị thay thế.
+
+**Kết quả phép thử “model ngày mai”:**
+
+- L1 và L2 có nguy cơ mất dần lợi thế khác biệt khi khả năng thiết kế và sinh nội dung bằng AI trở nên phổ biến.
+- L3–L8 vẫn tạo ra giá trị vì giải quyết các vấn đề về ngữ cảnh, tính nhất quán, cộng tác và quy trình làm việc.
+- Model mạnh hơn thậm chí có thể làm tăng giá trị của Figma nếu AI khai thác hiệu quả hơn dữ liệu thiết kế và tài nguyên hiện có.
+
+Như vậy, giá trị của Figma không chỉ đến từ việc bù đắp hạn chế của model mà còn từ việc kết nối AI với môi trường làm việc thực tế.
+
+### 3.2. Phép thử “chép trong 6 tháng”
+
+Giả định một đối thủ có đội ngũ kỹ thuật tốt, đủ ngân sách và quyền sử dụng các mô hình AI tương đương với Figma.
+
+| Bậc | Khả năng sao chép | Lớp liên quan | Lý do |
 |---|---|---|---|
-| TBD | TBD | TBD | TBD |
+| Bậc 1 | Tương đối dễ | L1, L2 | Đối thủ có thể sử dụng các model thương mại hoặc mã nguồn mở để xây dựng tính năng tạo giao diện và nội dung tương tự. Tuy nhiên, chưa đủ bằng chứng để khẳng định có thể tái tạo chất lượng của model chuyên biệt do Figma phát triển. |
+| Bậc 2 | Có thể sao chép một phần | L3, L4, L5, L6 | Đối thủ có thể xây dựng tính năng xử lý ngữ cảnh, design system, cộng tác và tích hợp. Tuy nhiên, đạt mức độ hoàn thiện và tương thích với quy trình doanh nghiệp cần thêm thời gian. |
+| Bậc 3 | Khó tái tạo trong 6 tháng | L7, L8 | Đối thủ không chỉ phải xây dựng phần mềm mà còn phải thu hút cộng đồng, nhà phát triển plugin và thuyết phục các tổ chức chuyển đổi tài nguyên, công cụ và quy trình hiện có. |
 
-### Phép thử “model ngày mai” (14 điểm)
+**Đối chứng cạnh tranh:**
 
-<!-- Xét từng lớp khi model nền tảng ngày mai tốt hơn; giải thích nhãn. -->
-| Lớp giá trị | Bền/Bù model yếu/Chưa xác định | Giải thích | Bằng chứng |
-|---|---|---|---|
-| TBD | TBD | TBD | TBD |
+[Penpot][S9] đã cung cấp component, design tokens, cộng tác, prototype và công cụ bàn giao cho Developer. Điều này cho thấy các tính năng cốt lõi của Figma không phải là lợi thế không thể sao chép.
 
-### Phép thử “chép trong 6 tháng” (8 điểm)
+Điểm khó sao chép hơn là sự kết hợp giữa:
 
-<!-- Dùng đúng các bậc được quy định trong bài học; nêu lý do và bằng chứng. -->
-| Lớp giá trị | Bậc đánh giá theo bài học | Lý do | Bằng chứng |
-|---|---|---|---|
-| TBD | TBD | TBD | TBD |
+- Hệ sinh thái người dùng và nhà phát triển bên thứ ba.
+- Tài nguyên thiết kế được tích lũy trong từng tổ chức.
+- Quy trình cộng tác đã được nhiều vai trò sử dụng.
+- Chi phí chuyển đổi sang một nền tảng khác.
 
-### Độ dày lớp bọc và kết luận (8 điểm)
+Theo báo cáo thường niên năm 2025 của Figma:
 
-**Độ dày:** TBD — mỏng/vừa/dày.  
-**Kết luận:** Lớp bọc của TBD [mỏng/vừa/dày], vì TBD. Kết luận này sai nếu TBD.
+- Khoảng 2/3 người dùng hoạt động hằng tháng trong quý IV/2025 không phải Designer.
+- Net Dollar Retention Rate đạt 136% vào cuối năm 2025.
+- Có 1.405 khách hàng đạt ARR trên 100.000 USD.
+
+Các số liệu này hỗ trợ nhận định rằng Figma đã mở rộng sâu vào quy trình của các tổ chức. Tuy nhiên, chúng không trực tiếp chứng minh rằng khách hàng không thể chuyển sang đối thủ.
+
+Nguồn: [Figma Form 10-K 2025][S6].
+
+**Kết quả:** L7 và L8 là hai lớp có tiềm năng tạo Moat mạnh nhất. L4, L5 và L6 đóng vai trò củng cố lợi thế thông qua sự tích hợp vào workflow của khách hàng.
+
+### 3.3. Độ dày lớp bọc và kết luận
+
+**Độ dày lớp bọc: Dày.**
+
+Figma không đơn thuần cung cấp giao diện để người dùng tương tác với mô hình AI. Nền tảng đã tích lũy các lớp giá trị về cộng tác, design system, workflow, hệ sinh thái và chi phí chuyển đổi trước khi tích hợp Generative AI.
+
+Lợi thế này liên hệ trực tiếp với F1 – Push ở §2: người dùng lựa chọn Figma để giảm sự phân mảnh và chi phí phối hợp trong quy trình phát triển sản phẩm, không chỉ để sử dụng AI.
+
+**Kết luận:**
+
+Lớp bọc của Figma dày, vì giá trị của sản phẩm không chỉ phụ thuộc vào chất lượng model AI mà còn được củng cố bởi dữ liệu thiết kế có cấu trúc, quy trình cộng tác, hệ sinh thái người dùng và chi phí chuyển đổi.
+
+Kết luận này sai nếu các đối thủ có thể cung cấp một quy trình thiết kế và phát triển sản phẩm tương đương, đồng thời cho phép doanh nghiệp di chuyển design system, tài nguyên, lịch sử cộng tác và các tích hợp hiện có với chi phí thấp, khiến người dùng không còn cần duy trì Figma.
+
+### Nguồn tham khảo
+
+[S1]: https://www.figma.com/ai/our-approach/
+[S2]: https://help.figma.com/hc/en-us/articles/23870272542231-Get-started-with-Figma-AI
+[S3]: https://developers.figma.com/docs/figma-mcp-server/
+[S4]: https://www.figma.com/design-systems/
+[S5]: https://www.figma.com/design/
+[S6]: https://www.sec.gov/Archives/edgar/data/1579878/000162828026009228/fig-20251231.htm
+[S7]: https://www.smashingmagazine.com/2019/09/migrating-design-systems-sketch-figma/
+[S8]: https://careers.semrush.com/blog/how-to-switch-from-sketch-to-figma/
+[S9]: https://penpot.app/features
 
 ## §4. Dự đoán (10 điểm)
 
