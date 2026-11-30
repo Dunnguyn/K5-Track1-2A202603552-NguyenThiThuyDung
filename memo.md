@@ -4,9 +4,9 @@
 
 **Mã học viên:** 2A202603552
 
-**Vì sao chọn sản phẩm này:** Figma là nền tảng thiết kế cộng tác có quá trình chuyển đổi từ công cụ thiết kế giao diện truyền thống sang hệ sinh thái phát triển sản phẩm tích hợp AI. Tôi muốn nghiên cứu cách Figma tận dụng những lợi thế đã xây dựng trước thời kỳ Generative AI để tạo ra giá trị khác biệt và duy trì khả năng cạnh tranh khi các mô hình AI ngày càng mạnh.
+**Vì sao chọn sản phẩm này:** Figma là nền tảng thiết kế cộng tác có quá trình chuyển đổi từ công cụ thiết kế giao diện truyền thống sang hệ sinh thái phát triển sản phẩm tích hợp AI. Tôi muốn nghiên cứu cách Figma tận dụng những lợi thế đã xây dựng trước thời kỳ Generative AI để tạo ra giá trị khác biệt và duy trì khả năng cạnh tranh khi các mô hình AI ngày càng mạnh. Đồng thời Figma là nền tảng tôi sử dụng xuyên suốt trong quá trình học và thực hành thiết kế UI/UX.
 
-## §1. Timeline
+## §1. Timeline (10 điểm)
 
 | ID | Thời điểm | Nước đi chiến lược | Bối cảnh lúc đó | Vì sao đây là nước đi lớn? | Link dẫn chứng |
 |---|---|---|---|---|---|
@@ -188,15 +188,29 @@ Kết luận này sai nếu các đối thủ có thể cung cấp một quy tr�
 [S9]: https://penpot.app/features
 
 ## §4. Dự đoán (10 điểm)
+**Thời gian dự đoán:** 6–12 tháng tới (06/2027–11/2027).
 
-<!-- Nêu ít nhất một dự đoán cụ thể trong 6–12 tháng tới; liên kết với §3 và §1 hoặc §2. -->
-| Dự đoán | Thời hạn | Lớp ở §3 | Nước đi ở §1 hoặc lực ở §2 | Lập luận |
-|---|---|---|---|---|
-| TBD | TBD | TBD | TBD | TBD |
+### Dự đoán 1: AI Agent tuân thủ Design System của doanh nghiệp
+
+- **Dự đoán:** Figma sẽ tăng cường khả năng tự động kiểm tra, phát hiện và đề xuất sửa các thiết kế không tuân thủ component, variables và quy chuẩn Design System của tổ chức.
+- **Lớp giá trị liên quan:** L3 – Xử lý ngữ cảnh và điều phối AI; L4 – Design System và dữ liệu thiết kế.
+- **Căn cứ:** M8 – Phát triển Figma Agent; F2 – Pull (lực kéo).
+- **Lập luận:** Khi khả năng tạo giao diện bằng AI trở nên phổ biến, lợi thế cạnh tranh sẽ dịch chuyển từ tốc độ sinh thiết kế sang khả năng tạo ra thiết kế phù hợp với quy chuẩn riêng của doanh nghiệp. Figma có lợi thế nhờ tài nguyên thiết kế có cấu trúc đã được khách hàng tích lũy.
+- **Điều kiện kiểm chứng:** Figma công bố khả năng tự động phát hiện và đề xuất sửa lỗi vi phạm Design System bằng AI Agent trong thời hạn dự đoán.
+
+### Dự đoán 2: Đồng bộ hai chiều giữa thiết kế và mã nguồn
+
+- **Dự đoán:** Figma sẽ mở rộng khả năng phát hiện sự sai lệch giữa bản thiết kế và mã nguồn, đồng thời hỗ trợ AI Agent đề xuất cập nhật thiết kế hoặc code để duy trì tính nhất quán.
+- **Lớp giá trị liên quan:** L6 – Workflow và tích hợp; L8 – Chi phí chuyển đổi.
+- **Căn cứ:** M4 – Dev Mode; M7 – MCP Server; F1 – Push (lực đẩy).
+- **Lập luận:** Sự thiếu đồng bộ giữa Designer và Developer là một trong những nguyên nhân thúc đẩy người dùng tìm kiếm giải pháp thay thế. Việc kết nối hai chiều giữa thiết kế và mã nguồn sẽ giúp giảm công việc phải làm lại, đồng thời tăng mức độ tích hợp của Figma vào quy trình phát triển phần mềm.
+- **Điều kiện kiểm chứng:** Figma hoặc tích hợp chính thức của Figma cung cấp khả năng phát hiện sai lệch giữa thiết kế và code, kèm đề xuất cập nhật để đồng bộ hai phía.
 
 ## §5. AI log (10 điểm)
 
 <!-- Chỉ ghi những công việc đã thực sự thực hiện và cách đã kiểm chứng. -->
 | Công việc | Việc AI làm | Việc người học tự làm | Cách kiểm chứng |
 |---|---|---|---|
-| TBD | TBD | TBD | TBD |
+| Lựa chọn và tìm hiểu sản phẩm | Tìm kiếm nguồn để người học tìm hiểu sản phẩm | Chọn sản phẩm Figma, tìm hiều và hoàn thiện §1 | Lựa chọn sản phẩm theo sở thích người học |
+| Hoàn thiện §2,3,4| Cấu trúc lại trình bày và văn phong từ bản nháp nội dung do người học cung cấp; Tìm kiếm nguồn thông tin liên quan | Tìm hiểu mục tiêu và phân tích, đưa ra nội dung nháp để AI trình bày lại; Kiểm chứng từng nguồn thông tin | §2. Tự đặt câu hỏi và xác định được 4 lực của sản phẩm và chọn ra được lực mạnh nhất, §3 Xác định được lớp bọc dày xét qua 3 bậc, §4 Tự đưa ra dự đoán cá nhân |
+
